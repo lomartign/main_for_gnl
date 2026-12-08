@@ -13,8 +13,9 @@ typedef struct s_stats
 }	t_stats;
 
 
-int	check_line(int fd, char *exepected, t_stats *stats);
+int		check_line(int fd, char *exepected, t_stats *stats);
 void	update_stats(t_stats *stats, int result);
+void	print_file(char *filename);
 char	*print_result(int result);
 
 #endif

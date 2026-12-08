@@ -13,12 +13,14 @@ int	main(void)
 	fd = open("test.txt", O_RDONLY);
 	if (fd == -1)
 		return (perror("open"), 1);
-	printf("\033[1;01m\\______\033[0m \033[1;32mTEST\033[0m \033[1;01m______/\033[0m\n");
+	printf("\033[1;01m\\______\033[0m \033[1;32mGNL TEST\033[0m \033[1;01m______/\033[0m\n");
 	printf("\n\033[1;01m|- Test 1 :\033[0m %s\n", print_result(check_line(fd, "Hello\n", &stats)));
 	printf("\033[1;01m|- Test 2 :\033[0m %s\n", print_result(check_line(fd, "World\n", &stats)));
 	printf("\033[1;01m|- Test 3 :\033[0m %s\n", print_result(check_line(fd, NULL, &stats)));
 	close(fd);
-	printf("\n\033[1;01m|---------------|\033[0m\n");
+	printf("\033[1;01m\\______\033[0m \033[1;32mGNL MAIN\033[0m \033[1;01m______/\033[0m\n");
+	print_file("test.txt");
+	printf("\n\033[1;01m|--------------------|\033[0m\n");
 	printf("\n\033[1;01mTotal :\033[0m %d\n", stats.total);
 	printf("\033[1;01mPassed :\033[0m \033[1;32m%d\033[0m\n", stats.passed);
 	printf("\033[1;01mFailed :\033[0m \033[1;31m%d\033[0m\n", stats.failed);
