@@ -32,3 +32,15 @@ int	check_line(int fd, char *exepected, t_stats *stats)
 	update_stats(stats, result);
 	return (result);
 }
+
+void	clear_gnl(int fd)
+{
+	char	*line;
+
+	line = get_next_line(fd);
+	while (line)
+	{
+		free(line);
+		line = get_next_line(fd);
+	}
+}

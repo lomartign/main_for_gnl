@@ -17,6 +17,7 @@ int	main(void)
 	printf("\n\033[1;01m|- Test 1 :\033[0m %s\n", print_result(check_line(fd, "Hello\n", &stats)));
 	printf("\033[1;01m|- Test 2 :\033[0m %s\n", print_result(check_line(fd, "World\n", &stats)));
 	printf("\033[1;01m|- Test 3 :\033[0m %s\n", print_result(check_line(fd, NULL, &stats)));
+	clear_gnl(fd);
 	close(fd);
 	printf("\n\033[1;01m\\______\033[0m \033[1;32mGNL MAIN\033[0m \033[1;01m______/\033[0m\n\n");
 	print_file("test.txt");
