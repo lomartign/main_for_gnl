@@ -16,9 +16,16 @@ void	print_file(char *filename)
 
 	i = 1;
 	fd = open(filename, O_RDONLY);
+	if (fd == -1)
+	{
+		perror("open");
+		return ;
+	}
+	line = get_next_line(fd);
 	while (line)
 	{
 		printf("\033[1;01m%d : \033[0m", i);
+		printf("%s", line);
 		free(line);
 		line = get_next_line(fd);
 		i++;
