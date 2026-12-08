@@ -6,6 +6,6 @@
 # include <stdio.h>
 
 int		check_line(int fd, char *exepected);
-void	print_result(int result);
+char	*print_result(int result);
 
 #endif
