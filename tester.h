@@ -5,6 +5,7 @@
 # include <fcntl.h>
 # include <stdio.h>
 
-int	check_line(int fd, char *exepected);
+int		check_line(int fd, char *exepected);
+void	print_result(int result);
 
 #endif
