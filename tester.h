@@ -6,3 +6,5 @@
 # include <stdio.h>
 
 int	check_line(int fd, char *exepected);
+
+#endif

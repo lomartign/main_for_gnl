@@ -1,6 +1,6 @@
 #include "tester.h"
 
-static int	strcmp(char *s1, char *s2)
+static int	ft_strcmp(char *s1, char *s2)
 {
 	int	i;
 
@@ -25,7 +25,7 @@ int	check_line(int fd, char *exepected)
 		result = 1;
 	else if (line && exepected)
 	{
-		if (strcmp(line, exepected) == 0)
+		if (ft_strcmp(line, exepected) == 0)
 			result = 1;
 	}
 	free(line);
