@@ -5,6 +5,15 @@
 # include <fcntl.h>
 # include <stdio.h>
 
+typedef struct	s_stats
+{
+	int	total;
+	int	passed;
+	int	failed;
+}	t_stats;
+
+
+void	update_stats(t_stats *stats, int result);
 int		check_line(int fd, char *exepected);
 char	*print_result(int result);
 
