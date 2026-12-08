@@ -3,11 +3,11 @@
 int	main(void)
 {
 	t_stats	stats;
+	int		fd;
 
 	stats.total = 0;
 	stats.passed = 0;
 	stats.failed = 0;
-	int		fd;
 
 	fd = 0;
 	fd = open("test.txt", O_RDONLY);
