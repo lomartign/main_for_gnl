@@ -22,7 +22,13 @@ get_next_line/
 |--- main_for_gnl/
 	 |--- Makefile
 	 |--- main.c
+	 |--- check_line.c
+	 |--- display.c
+	 |--- stats.c
+	 |--- tester.h
 	 |--- test.txt
+	 |--- main.txt
+	 |--- README.md
 ```
 
 ## Comment l'utiliser ?
