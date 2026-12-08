@@ -41,18 +41,31 @@ Le Makefile s'occupe de tout : la compilation, le lancement du test et la suppre
 
 ### Exemple de résultat
 ```bash
-\______ TEST ______/
+\______ GNL TEST ______/
 
-|- Line 1 : Hello
+|- Test 1 : [OK]
+|- Test 2 : [OK]
+|- Test 3 : [OK]
 
-|- Line 2 : World
+\______ GNL MAIN ______/
 
-|-[ TESTS COMPLETE ]-|
+1 : This
+2 : is
+3 : a
+4 : test
+
+|--------------------|
+
+Total : 3
+Passed : 3
+Failed : 0
+
+|-[  TESTS COMPLETE ]-|
 ```
 
 ## Personnalisation
 
-Vous pouvez modifier le fichier `test.txt` comme bon vous semble pour tester votre GNL avec des lignes longues, des lignes vides ou même un fichier complètement vide.
+Vous pouvez modifier le fichier `main.txt` comme bon vous semble pour tester votre GNL avec des lignes longues, des lignes vides ou même un fichier complètement vide.
 
 Vous pouvez également modifier le `BUFFER_SIZE` directement dans le Makefile, Par défaut, il est défini à **42** *(évidemment)*.
 
