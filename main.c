@@ -20,10 +20,10 @@ int	main(void)
 	{
 		printf("\n\033[1;01m|- Line %d : \033[0m", i);
 		printf("\033[37m%s\033[0m", line);
+		free(line);
 		line = get_next_line(fd);
 		i++;
 	}
-	free(line);
 	close(fd);
 	printf("\n\033[1;01m|-[\033[0m \033[0m \033[1;32mTESTS COMPLETE\033[0m \033[1;01m]-|\033[0m\n");
 	printf("\n");
