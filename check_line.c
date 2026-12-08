@@ -1,0 +1,33 @@
+#include "tester.h"
+
+static int	strcmp(char *s1, char *s2)
+{
+	int	i;
+
+	i = 0;
+	while (s1[i] || s2[i])
+	{
+		if (s1[i] != s2[i])
+			return (s1[i] - s2[i]);
+		i++;
+	}
+	return (0);
+}
+
+int	check_line(int fd, char *exepected)
+{
+	char	*line;
+	int		result;
+
+	line = get_next_line(fd);
+	result = 0;
+	if (!line && !exepected)
+		result = 1;
+	else if (line && exepected)
+	{
+		if (strcmp(line, exepected) == 0)
+			result = 1;
+	}
+	free(line);
+	return (result);
+}
