@@ -20,7 +20,7 @@ int	main(void)
 	clear_gnl(fd);
 	close(fd);
 	printf("\n\033[1;01m\\______\033[0m \033[1;32mGNL MAIN\033[0m \033[1;01m______/\033[0m\n\n");
-	print_file("test.txt");
+	print_file("main.txt");
 	printf("\n\033[1;01m|--------------------|\033[0m\n");
 	printf("\n\033[1;01mTotal :\033[0m %d\n", stats.total);
 	printf("\033[1;01mPassed :\033[0m \033[1;32m%d\033[0m\n", stats.passed);
