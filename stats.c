@@ -2,14 +2,9 @@
 
 void	update_stats(t_stats *stats, int result)
 {
+	stats->total++;
 	if (result == 1)
-	{
-		stats->passed += 1;
-		stats->total += 1;
-	}
+		stats->passed++;
 	else
-	{
-		stats->failed += 1;
-		stats->total += 1;
-	}
+		stats->failed++;
 }

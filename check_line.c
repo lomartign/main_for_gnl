@@ -14,7 +14,7 @@ static int	ft_strcmp(char *s1, char *s2)
 	return (0);
 }
 
-int	check_line(int fd, char *exepected)
+int	check_line(int fd, char *exepected, t_stats *stats)
 {
 	char	*line;
 	int		result;
@@ -29,5 +29,6 @@ int	check_line(int fd, char *exepected)
 			result = 1;
 	}
 	free(line);
+	update_stats(stats, result);
 	return (result);
 }

@@ -5,7 +5,7 @@
 # include <fcntl.h>
 # include <stdio.h>
 
-typedef struct	s_stats
+typedef struct s_stats
 {
 	int	total;
 	int	passed;
@@ -13,8 +13,8 @@ typedef struct	s_stats
 }	t_stats;
 
 
+int	check_line(int fd, char *exepected, t_stats *stats);
 void	update_stats(t_stats *stats, int result);
-int		check_line(int fd, char *exepected);
 char	*print_result(int result);
 
 #endif
