@@ -5,3 +5,5 @@ RM = rm a.out
 
 all:
 	clear && $(CCC) $(PROGRAM) && $(TEST) && $(RM)
+
+re: $RM all
