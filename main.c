@@ -18,8 +18,8 @@ int	main(void)
 	printf("\033[1;01m|- Test 2 :\033[0m %s\n", print_result(check_line(fd, "World\n", &stats)));
 	printf("\033[1;01m|- Test 3 :\033[0m %s\n", print_result(check_line(fd, NULL, &stats)));
 	close(fd);
-	printf("\n\033[1;01m|---------------|\033[0m");
-	printf("\033[1;01mTotal :\033[0m %d\n", stats.total);
+	printf("\n\033[1;01m|---------------|\033[0m\n");
+	printf("\n\033[1;01mTotal :\033[0m %d\n", stats.total);
 	printf("\033[1;01mPassed :\033[0m \033[1;32m%d\033[0m\n", stats.passed);
 	printf("\033[1;01mFailed :\033[0m \033[1;31m%d\033[0m\n", stats.failed);
 	printf("\n\033[1;01m|-[\033[0m \033[0m \033[1;32mTESTS COMPLETE\033[0m \033[1;01m]-|\033[0m\n");
